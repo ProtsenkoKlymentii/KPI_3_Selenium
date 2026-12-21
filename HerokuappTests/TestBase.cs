@@ -2,7 +2,6 @@ using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
 using OpenQA.Selenium.Support.UI;
 
-// Тести запускаються по черзі, щоб одночасно було відкрито лише одне вікно браузера.
 [assembly: CollectionBehavior(DisableTestParallelization = true)]
 
 namespace HerokuappTests
